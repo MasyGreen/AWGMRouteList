@@ -1,13 +1,22 @@
-devexpress.com
-intel.com
-turnkeylinux.org
-myheritage.com
-notbad.cloud
-xpipe.io
-inferno.name
-ishosting.com
-ghcr.io
-seafile.com
-owncloud.com
-immich.app
-immich.cloud
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+       "devexpress.com",
+       "intel.com",
+       "turnkeylinux.org",
+       "myheritage.com",
+       "notbad.cloud",
+       "xpipe.io",
+       "inferno.name",
+       "ishosting.com",
+       "ghcr.io",
+       "seafile.com",
+       "owncloud.com",
+       "immich.app",
+       "immich.cloud"
+      ]
+    }
+  ]
+}
