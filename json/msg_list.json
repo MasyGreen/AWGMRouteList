@@ -3,19 +3,19 @@
   "rules": [
     {
       "domain_suffix": [
-       "devexpress.com",
-       "intel.com",
-       "turnkeylinux.org",
-       "myheritage.com",
-       "notbad.cloud",
-       "xpipe.io",
-       "inferno.name",
-       "ishosting.com",
-       "ghcr.io",
-       "seafile.com",
-       "owncloud.com",
-       "immich.app",
-       "immich.cloud"
+        "devexpress.com",
+        "ghcr.io",
+        "immich.app",
+        "immich.cloud",
+        "inferno.name",
+        "intel.com",
+        "ishosting.com",
+        "myheritage.com",
+        "notbad.cloud",
+        "owncloud.com",
+        "seafile.com",
+        "turnkeylinux.org",
+        "xpipe.io"
       ]
     }
   ]
