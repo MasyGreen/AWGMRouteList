@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+		"ficbook.net",
+		"allapp.link",
+		"firebaselogging-pa.googleapis.com",
+		"italki.com",
+		"api.italki.com.cn",
+		"italki.link",
+		"italkiapp.com",
+		"opentok.com"
+      ]
+    }
+  ]
+}
+
